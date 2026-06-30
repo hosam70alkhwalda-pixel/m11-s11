@@ -22,7 +22,7 @@ requests per level) used here.
 | 25 | 123.85 ms | 403.09 ms | 593.67 ms | 1.00% |
 | 50 | 200.75 ms | 499.77 ms | 546.62 ms | 2.00% |
 
-![Latency vs Load](charts\latency-vs-load.png)
+![Latency vs Load](charts/latency-vs-load.png)
 
 ## Latency Knee
 
